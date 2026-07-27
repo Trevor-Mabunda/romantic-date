@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Will You Go Out With Me? ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="music/Westlife_-_My_Love.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn">
+    🔊 Music
+    </button>
+
+    <!-- Floating Hearts -->
+    <div class="hearts"></div>
+<!-- ===================== -->
+<!-- LANDING PAGE -->
+<!-- ===================== -->
+
+<section class="landing">
+
+    <div class="glass-card animate__animated animate__zoomIn">
+
+        <h1>❤️ Someone Has Something Special To Ask You ❤️</h1>
+
+        <p>Every beautiful story begins with one simple question...</p>
+
+        <button id="openBtn">Open ❤️</button>
+
+    </div>
+
+</section>
+<!-- ===================== -->
+<!-- PROPOSAL PAGE -->
+<!-- ===================== -->
+
+<section class="proposal hidden" id="proposal">
+
+    <div class="glass-card proposal-card animate__animated animate__zoomIn">
+
+        <img src="c:\Users\USER\Documents\Websites\images\heart.png" class="heart-image">
+
+        <h2>Will You Go Out With Me?</h2>
+
+        <p class="message">
+
+            Since the day we met,
+            you've made life brighter.
+
+            ❤️
+
+            I'd love to take you on a date.
+
+        </p>
+
+        <div class="buttons">
+
+            <button id="yesBtn">
+
+                YES ❤️
+
+            </button>
+
+            <button id="noBtn">
+
+                NO 💔
+
+            </button>
+
+        </div>
+
+        <p id="tease"></p>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- CELEBRATION PAGE -->
+<!-- ===================== -->
+
+<section class="celebration hidden" id="celebration">
+
+    <div class="glass-card celebrate-card animate__animated animate__fadeInUp">
+
+        <h1 class="celebrate-title">
+            🎉 SHE SAID YES!! ❤️
+        </h1>
+
+        <p class="celebrate-text">
+            You just made me the happiest guy alive.
+            ❤️
+            I can't wait to spend an amazing day with you.
+        </p>
+
+        <button id="continueBtn">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- DATE PLANNER -->
+<!-- ===================== -->
+
+<section class="planner hidden" id="planner">
+
+    <div class="glass-card planner-card animate__animated animate__fadeIn">
+
+        <h1>❤️ Our First Date ❤️</h1>
+
+        <p>
+            Since you said YES 🥹,
+            let's plan our special day.
+        </p>
+
+        <div class="form-group">
+
+            <label>📅 Choose a Date</label>
+
+            <input type="date" id="date">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>⏰ Choose Time</label>
+
+            <input type="time" id="time">
+
+        </div>
+
+        <div class="form-group">
+
+    <label>📍 Choose Our Date</label>
+
+    <div class="places">
+
+    <div class="place-card" data-place="Romantic Dinner">
+        <img src="c:\Users\USER\Documents\Websites\images\restuarent.jpg" alt="Restaurant">
+        <h3>🍝 Romantic Dinner</h3>
+    </div>
+
+    <div class="place-card" data-place="Movie Night">
+        <img src="c:\Users\USER\Documents\Websites\images\movie.jpg" alt="Movie">
+        <h3>🎬 Movie Night</h3>
+    </div>
+
+    <div class="place-card" data-place="Coffee Date">
+        <img src="c:\Users\USER\Documents\Websites\images\coffee.png" alt="Coffee">
+        <h3>☕ Coffee Date</h3>
+    </div>
+
+    <div class="place-card" data-place="Sunset Picnic">
+        <img src="c:\Users\USER\Documents\Websites\images\picnic.jpg" alt="Picnic">
+        <h3>🌅 Sunset Picnic</h3>
+    </div>
+
+</div>
+
+</div>
+
+        <button id="plannerBtn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- FINAL INVITATION -->
+<!-- ===================== -->
+
+<section class="invitation hidden" id="invitation">
+
+    <div class="glass-card invitation-card animate__animated animate__zoomIn">
+
+        <h1>❤️ It's Official ❤️</h1>
+
+        <p class="invite-message">
+            I can't wait to spend this special day with you.
+        </p>
+
+        <div class="invite-details">
+
+            <h2>📅 <span id="finalDate"></span></h2>
+
+            <h2>⏰ <span id="finalTime"></span></h2>
+
+            <h2>📍 <span id="finalPlace"></span></h2>
+
+        </div>
+
+        <img src="ic:\Users\USER\Documents\Websites\images\flower.png" class="flowers">
+
+        <h3 class="love-text">
+            Every moment with you is my favorite moment. ❤️
+        </h3>
+
+    </div>
+
+</section>
+
+<!-- ===================== -->
+<!-- LOVE LETTER -->
+<!-- ===================== -->
+
+<section class="love-letter hidden" id="loveLetter">
+
+    <div class="glass-card letter-card animate__animated animate__fadeIn">
+
+        <h1>❤️ A Letter For You ❤️</h1>
+
+        <p id="typingText"></p>
+
+        <button id="nextGallery">
+
+            Our Memories ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
